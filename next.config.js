@@ -14,7 +14,6 @@ if (isGithubActions) {
 
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
   output: 'export',
   
   // CICD

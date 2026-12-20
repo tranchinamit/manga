@@ -57,11 +57,11 @@ export default function Intro() {
             </div>
             <div className="flex mv2">
               <IconText
-                icon={<ReadOutlined rev={undefined} />}
+                icon={<ReadOutlined />}
                 text={<Text className="o-65">{views.toLocaleString()}</Text>}
               />
               <IconText
-                icon={<LikeOutlined rev={undefined} />}
+                icon={<LikeOutlined />}
                 text={<Text className="o-65">{like.toLocaleString()}</Text>}
               />
             </div>
@@ -83,11 +83,11 @@ export default function Intro() {
         <div className="absolute top-0 right-0">
           <Button
             className="btn__transparent--override mr2"
-            icon={<ShareAltOutlined rev={undefined} />}
+            icon={<ShareAltOutlined />}
           />
           <Button
             className="btn__transparent--override"
-            icon={<MoreOutlined rev={undefined} />}
+            icon={<MoreOutlined />}
           />
         </div>
       </div>

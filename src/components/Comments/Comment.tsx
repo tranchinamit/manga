@@ -35,11 +35,11 @@ export default function Comment({
         <div className="fs-sm o-85 color-white">{comment}</div>
         <div className="flex items-center">
           <IconText
-            icon={<LikeOutlined rev={undefined} />}
+            icon={<LikeOutlined />}
             text={<Text className="o-65">{kFormatter(like)}</Text>}
           />
           <IconText
-            icon={<MessageOutlined rev={undefined} />}
+            icon={<MessageOutlined />}
             text={<Text className="o-65">{kFormatter(threads)}</Text>}
           />
           <div className="fs-sm o-45 color-white">Reply</div>

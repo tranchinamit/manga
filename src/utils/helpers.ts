@@ -13,3 +13,7 @@ export const handleCommentTime = (datetime: number) => {
     return `${Math.round(timeNum / (1000 * 3600 * 24))} days ago`;
   }
 }
+export const handleLastReadTime = (lastReadDate: number) => {
+  const daysDiff = Math.round((lastReadDate - Date.now()) / (1000 * 3600 * 24));
+  return daysDiff > 1 ? `Last read ${daysDiff} days ago` : "Last read today";
+}

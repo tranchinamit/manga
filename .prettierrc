@@ -6,7 +6,6 @@
     "^react(.*)",
     "<THIRD_PARTY_MODULES>",
     "@/app/(.*)",
-    "@/layouts/(.*)",
     "@/components/(.*)",
     "@/context/(.*)",
     "@/mocks/(.*)",

@@ -15,7 +15,7 @@ export default function Comment() {
         <Input className="input--transparent" placeholder="Add your comment" />
 
         <Button className="btn__primary--override fs-sm mt-24">
-          <SendOutlined rev={undefined} className="color-black" /> Add Comment
+          <SendOutlined className="color-black" /> Add Comment
         </Button>
       </div>
     </div>
